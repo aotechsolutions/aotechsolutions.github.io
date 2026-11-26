@@ -1,0 +1,419 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>AO Tech Solutions</title>
+<meta name="description" content="POS systems, Odoo ERP, custom software and websites for restaurants, cafés and retail.">
+<link rel="icon" href="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header id="nav">
+  <div class="nav-w">
+    <a class="brand" href="#top"><img src="assets/logo.png" alt="AO"><b>AO Tech Solutions</b></a>
+    <nav id="menu" aria-label="Primary">
+      <a href="#about" data-k="about"></a>
+      <a href="#services" data-k="services"></a>
+      <a href="#odoo" data-k="odoo"></a>
+      <a href="#pos" data-k="pos"></a>
+      <a href="#work" data-k="work"></a>
+      <a href="#contact" data-k="contact"></a>
+    </nav>
+    <div class="nav-act">
+      <button id="lang" class="chamfer-btn" type="button" aria-label="Language">عربي</button>
+      <button id="mob-btn" class="chamfer-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menu">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+          <path d="M3 6h18M6 12h15M3 18h12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="hero-stage">
+      <div class="hero-bg-wrap" aria-hidden="true">
+        <svg class="hero-bg-arrow" viewBox="0 0 1200 600" preserveAspectRatio="none">
+          <defs>
+            <linearGradient id="hbgPulseGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+              <stop offset="0%" stop-color="#7A122C"/>
+              <stop offset="50%" stop-color="#C81E4A"/>
+              <stop offset="100%" stop-color="#7A122C"/>
+            </linearGradient>
+            <filter id="hbgGlow" x="-25%" y="-25%" width="150%" height="150%">
+              <feGaussianBlur stdDeviation="3.5" result="blur"/>
+              <feMerge>
+                <feMergeNode in="blur"/>
+                <feMergeNode in="SourceGraphic"/>
+              </feMerge>
+            </filter>
+            <marker id="hbg-head" viewBox="0 0 14 14" refX="10" refY="7" markerWidth="11" markerHeight="11" orient="auto">
+              <polygon class="hbg-tip-poly" points="1,1.5 13,7 1,12.5 3.6,7" fill="#7A122C"/>
+            </marker>
+            <marker id="hbg-head-glow" viewBox="0 0 18 18" refX="12" refY="9" markerWidth="14" markerHeight="14" orient="auto">
+              <polygon class="hbg-tip-glow" points="3,3.5 15,9 3,14.5 5.6,9" fill="#C81E4A" filter="url(#hbgGlow)"/>
+            </marker>
+          </defs>
+          <path class="hbg-base" pathLength="1" d="M 0 540 L 240 500 L 252 510 L 510 426 L 522 436 L 810 272 L 824 284 L 1152 84" fill="none" stroke="#7A122C" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter" vector-effect="non-scaling-stroke" marker-end="url(#hbg-head)"/>
+          <path class="hbg-pulse" pathLength="1" d="M 0 540 L 240 500 L 252 510 L 510 426 L 522 436 L 810 272 L 824 284 L 1152 84" fill="none" stroke="url(#hbgPulseGrad)" stroke-width="3" stroke-linecap="round" stroke-linejoin="miter" vector-effect="non-scaling-stroke" filter="url(#hbgGlow)"/>
+          <path class="hbg-tip-anchor" d="M 824 284 L 1152 84" fill="none" stroke="none" marker-end="url(#hbg-head-glow)"/>
+        </svg>
+      </div>
+
+      <div class="hero-w">
+        <div class="hcopy">
+          <div class="eyebrow hero-kicker h-stagger" style="--st:0">
+            <span class="kicker-dot" aria-hidden="true"></span>
+            <span data-k="hk"></span>
+          </div>
+          <h1 class="h-stagger" style="--st:1" data-k="h1"></h1>
+          <p class="hero-sub h-stagger" style="--st:2" data-k="sub"></p>
+          <div class="cta h-stagger" style="--st:3">
+            <a class="btn bevel" id="demo" href="#contact">
+              <span data-k="demo"></span>
+              <svg class="btn-arrow" viewBox="0 0 18 18" width="16" height="16" aria-hidden="true">
+                <path d="M5 13L13 5M7 5h6v6" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+            <a class="btn g" href="#work" data-k="see"></a>
+          </div>
+          <ul class="hero-proof h-stagger" style="--st:4">
+            <li><i class="proof-ico" aria-hidden="true"></i><span data-k="hl1"></span></li>
+            <li><i class="proof-ico" aria-hidden="true"></i><span data-k="hl2"></span></li>
+            <li><i class="proof-ico" aria-hidden="true"></i><span data-k="hl3"></span></li>
+          </ul>
+        </div>
+
+        <div class="hero-mark">
+          <div class="hero-mark-hover">
+            <div class="hero-mark-float">
+              <div class="hero-logo-stage">
+                <img src="assets/logo.png" alt="AO Tech Solutions" class="hero-brand-logo" />
+                <span class="hero-logo-sheen" aria-hidden="true"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-showcase h-stagger" style="--st:4">
+      <div class="showcase">
+        <div class="sc-layer" aria-hidden="true"></div>
+        <div class="sc-card" id="showcase-card">
+          <div class="sc-top">
+            <div class="sc-tabs" id="sc-tabs" role="tablist" aria-label="Product modules"></div>
+            <div class="sc-status">
+              <span class="live-dot" aria-hidden="true"></span>
+              <span id="sc-sync"></span>
+            </div>
+          </div>
+          <div class="sc-body" id="sc-panel" role="tabpanel"></div>
+          <div class="sc-foot">
+            <span class="sc-brand" data-k="scBrand"></span>
+            <button type="button" class="sc-demo-btn" id="sc-demo-btn">
+              <span class="sc-play-ico" aria-hidden="true">
+                <svg viewBox="0 0 16 16" width="12" height="12"><polygon points="4,2.5 13.5,8 4,13.5" fill="currentColor"/></svg>
+              </span>
+              <span data-k="demoPlay"></span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="mq" aria-hidden="true"><div id="mq"></div></div>
+
+  <section id="story" class="story" data-s="0">
+    <div class="stick">
+      <div class="sc">
+        <div class="sc-head">
+          <div class="ring-gauge" aria-hidden="true">
+            <svg viewBox="0 0 64 64">
+              <g class="rg-track" fill="none" stroke-width="5.5">
+                <path d="M35 6 A26 26 0 0 1 58 29"/>
+                <path d="M58 35 A26 26 0 0 1 35 58"/>
+                <path d="M29 58 A26 26 0 0 1 6 35"/>
+                <path d="M6 29 A26 26 0 0 1 29 6"/>
+              </g>
+              <g class="rg-fill" fill="none" stroke-width="5.5">
+                <path class="rg-q0" d="M35 6 A26 26 0 0 1 58 29"/>
+                <path class="rg-q1" d="M58 35 A26 26 0 0 1 35 58"/>
+                <path class="rg-q2" d="M29 58 A26 26 0 0 1 6 35"/>
+                <path class="rg-q3" d="M6 29 A26 26 0 0 1 29 6"/>
+              </g>
+              <line x1="32" y1="2" x2="32" y2="10" stroke="var(--paper)" stroke-width="2.5"/>
+              <line x1="32" y1="54" x2="32" y2="62" stroke="var(--paper)" stroke-width="2.5"/>
+            </svg>
+            <b class="rg-num">01</b>
+          </div>
+          <div class="eyebrow"><span data-k="stTag"></span></div>
+        </div>
+        <h2 data-k="st"></h2>
+        <div class="steps">
+          <div class="step"><span class="step-idx" aria-hidden="true">01 / 04</span><h3 data-k="s0t"></h3><p data-k="s0d"></p></div>
+          <div class="step"><span class="step-idx" aria-hidden="true">02 / 04</span><h3 data-k="s1t"></h3><p data-k="s1d"></p></div>
+          <div class="step"><span class="step-idx" aria-hidden="true">03 / 04</span><h3 data-k="s2t"></h3><p data-k="s2d"></p></div>
+          <div class="step"><span class="step-idx" aria-hidden="true">04 / 04</span><h3 data-k="s3t"></h3><p data-k="s3d"></p></div>
+        </div>
+        <i class="rail" aria-hidden="true"><b></b></i>
+      </div>
+
+      <div class="win-wrap" aria-hidden="true">
+        <div class="win">
+          <div class="bar">
+            <svg class="bar-o" viewBox="0 0 20 20" width="16" height="16">
+              <path d="M10 2a8 8 0 0 1 7.6 5.5M17.6 12.5A8 8 0 0 1 10 18M7.5 17.6A8 8 0 0 1 2.4 7.5" fill="none" stroke="var(--crim)" stroke-width="2.4"/>
+            </svg>
+            <span class="bar-title">AO POS</span>
+            <em class="bar-step">01 / 04</em>
+          </div>
+          <div class="panes" id="story-panes">
+            <div class="pane p0" id="wp0"></div>
+            <div class="pane p1" id="wp1"></div>
+            <div class="pane p2" id="wp2"></div>
+            <div class="pane p3" id="wp3"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="ao-seam" aria-hidden="true">
+    <svg viewBox="0 0 1200 32" preserveAspectRatio="none">
+      <line x1="0" y1="16" x2="556" y2="16" stroke="currentColor" stroke-width="1"/>
+      <path d="M566 24 L592 8 L602 18 L630 6" fill="none" stroke="var(--crim)" stroke-width="2.5"/>
+      <polygon points="638,3 624,6 631,14" fill="var(--crim)"/>
+      <line x1="646" y1="16" x2="1200" y2="16" stroke="currentColor" stroke-width="1"/>
+    </svg>
+  </div>
+
+  <section id="about" class="about-sec">
+    <div class="w two about-grid">
+      <div class="about-lead">
+        <div class="eyebrow"><i class="seg-dot" aria-hidden="true"></i><span data-k="abTag"></span></div>
+        <h2 data-k="about"></h2>
+        <p class="lead-copy" data-k="abt"></p>
+        <svg class="about-wm" viewBox="0 0 260 140" aria-hidden="true">
+          <polygon points="18,128 72,22 126,128" fill="none" stroke="currentColor" stroke-width="2"/>
+          <path d="M174 26 A52 52 0 1 1 173.9 26" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="60 12"/>
+          <path d="M84 128 L158 76 L168 88 L242 22" fill="none" stroke="var(--crim)" stroke-width="3"/>
+          <polygon points="252,14 228,18 240,34" fill="var(--crim)"/>
+        </svg>
+      </div>
+      <div class="vm">
+        <div class="vm-card">
+          <svg class="vm-ring" viewBox="0 0 36 36" width="32" height="32" aria-hidden="true">
+            <circle cx="18" cy="18" r="13" fill="none" stroke="var(--rule)" stroke-width="3" stroke-dasharray="22 5"/>
+            <path d="M18 5 A13 13 0 0 1 29.8 23.5" fill="none" stroke="var(--crim)" stroke-width="3.5"/>
+          </svg>
+          <div><h3 data-k="vis"></h3><p data-k="visT"></p></div>
+        </div>
+        <div class="vm-card">
+          <svg class="vm-ring" viewBox="0 0 36 36" width="32" height="32" aria-hidden="true">
+            <circle cx="18" cy="18" r="13" fill="none" stroke="var(--rule)" stroke-width="3" stroke-dasharray="22 5"/>
+            <path d="M18 5 A13 13 0 1 1 6.2 23.5" fill="none" stroke="var(--crim)" stroke-width="3.5"/>
+          </svg>
+          <div><h3 data-k="mis"></h3><p data-k="misT"></p></div>
+        </div>
+        <div class="vm-card">
+          <svg class="vm-ring" viewBox="0 0 36 36" width="32" height="32" aria-hidden="true">
+            <circle cx="18" cy="18" r="13" fill="none" stroke="var(--crim)" stroke-width="3.5" stroke-dasharray="22 5"/>
+          </svg>
+          <div><h3 data-k="val"></h3><p data-k="valT"></p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="w">
+      <div class="sec-head">
+        <div class="eyebrow"><i class="seg-dot" aria-hidden="true"></i><span data-k="svTag"></span></div>
+        <h2 data-k="services"></h2>
+      </div>
+      <div id="sv"></div>
+    </div>
+  </section>
+
+  <section id="mobile-app" class="mob-sec">
+    <div class="w mob-grid">
+      <div class="mob-copy">
+        <div class="eyebrow mob-badge rv"><i class="seg-dot" aria-hidden="true"></i><span data-k="mobTag"></span></div>
+        <h2 data-k="mobH2"></h2>
+        <p class="mob-sub rv" data-k="mobSub"></p>
+        <ul id="mob-pts" class="mob-pts"></ul>
+        <div class="mob-act rv">
+          <a class="btn bevel" id="mob-cta" href="#contact">
+            <span data-k="mobCta"></span>
+            <svg class="btn-arrow" viewBox="0 0 18 18" width="16" height="16" aria-hidden="true">
+              <path d="M5 13L13 5M7 5h6v6" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="mob-stage">
+        <div class="mob-tabs" id="mob-tabs" role="tablist" aria-label="Mobile app preview"></div>
+        <div class="mob-3d-scene" id="mob-3d">
+          <div class="phone-rise mob-3d-world" id="phone-rise">
+            <div class="iphone-3d">
+              <div class="iphone-edge" aria-hidden="true"></div>
+              <div class="iphone-mid" aria-hidden="true"></div>
+              <div class="iphone-btn act" aria-hidden="true"></div>
+              <div class="iphone-btn vol1" aria-hidden="true"></div>
+              <div class="iphone-btn vol2" aria-hidden="true"></div>
+              <div class="phone-bezel">
+                <div class="phone-screen">
+                  <div class="ph-sheen" aria-hidden="true"></div>
+                  <div class="ph-ios-bar" aria-hidden="true">
+                    <span class="ph-time">9:41</span>
+                    <span class="phone-notch"></span>
+                    <span class="ph-sys">
+                      <svg viewBox="0 0 16 11" width="14" height="10"><rect x="1" y="7" width="2.2" height="3.5" rx=".7" fill="currentColor"/><rect x="4.6" y="5" width="2.2" height="5.5" rx=".7" fill="currentColor"/><rect x="8.2" y="3" width="2.2" height="7.5" rx=".7" fill="currentColor"/><rect x="11.8" y="1" width="2.2" height="9.5" rx=".7" fill="currentColor"/></svg>
+                      <svg viewBox="0 0 15 11" width="13" height="10"><path d="M1.2 4a9.2 9.2 0 0 1 12.6 0M3.7 6.6a5.6 5.6 0 0 1 7.6 0M6.4 9.1a1.8 1.8 0 0 1 2.2 0" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                      <svg viewBox="0 0 22 11" width="19" height="10"><rect x=".7" y="1" width="17.5" height="9" rx="2.5" fill="none" stroke="currentColor" stroke-opacity=".55" stroke-width="1.2"/><rect x="2.2" y="2.5" width="13.5" height="6" rx="1.2" fill="currentColor"/><path d="M19.8 3.8v3.4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-opacity=".65"/></svg>
+                    </span>
+                  </div>
+                  <div class="ph-head">
+                    <span class="ph-brand">AO Mobile</span>
+                    <span class="ph-sync"><i class="live-dot" aria-hidden="true"></i><span data-k="mobSync"></span></span>
+                  </div>
+                  <div class="ph-body" id="mob-panel" role="tabpanel"></div>
+                  <div class="ph-home-bar" aria-hidden="true"></div>
+                </div>
+              </div>
+            </div>
+            <div class="mob-widgets" id="mob-widgets" aria-live="polite"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="odoo" class="odoo-sec">
+    <div class="w two odoo-grid">
+      <div class="odoo-copy">
+        <div class="eyebrow"><i class="seg-dot" aria-hidden="true"></i><span data-k="odTag"></span></div>
+        <h2 data-k="odT"></h2>
+        <p data-k="od1"></p>
+        <p data-k="od2"></p>
+        <div class="od-schema">
+          <svg viewBox="0 0 44 44" width="40" height="40" aria-hidden="true">
+            <path d="M22 4a18 18 0 0 1 17 12M39 28A18 18 0 0 1 22 40M16 39A18 18 0 0 1 5 16" fill="none" stroke="var(--wine)" stroke-width="3"/>
+            <path d="M13 30l6-6 3 3 9-9M25 18h6v6" fill="none" stroke="var(--crim)" stroke-width="2.2" stroke-linecap="square"/>
+          </svg>
+          <span data-k="odDiag"></span>
+        </div>
+      </div>
+      <ul id="od" class="chips"></ul>
+    </div>
+  </section>
+
+  <section id="pos" class="pos">
+    <svg class="pos-wm" viewBox="0 0 1200 560" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M620 580 L890 310 L920 340 L1180 80" fill="none" stroke="#ffffff" stroke-width="28" opacity=".045"/>
+      <polygon points="1220,40 1120,66 1194,140" fill="#ffffff" opacity=".045"/>
+      <circle cx="960" cy="300" r="190" fill="none" stroke="#ffffff" stroke-width="20" stroke-dasharray="180 24" opacity=".04"/>
+    </svg>
+    <div class="w pos-w">
+      <div class="eyebrow inv"><i class="seg-dot" aria-hidden="true"></i><span data-k="posTag"></span></div>
+      <h2>AO POS</h2>
+      <p class="lead" data-k="posT"></p>
+      <ul id="cap"></ul>
+      <div class="pos-foot">
+        <span class="badge"><i class="ring-dot" aria-hidden="true"></i><span data-k="off"></span></span>
+        <a class="btn inv-g" href="#work/restaurants">
+          <span data-k="watch"></span>
+          <svg class="btn-arrow" viewBox="0 0 18 18" width="15" height="15" aria-hidden="true">
+            <path d="M3 15l4.2-4.2 1.8 1.8 5.2-5.2M10.2 6.8H14.8v4.6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section id="who-sec">
+    <div class="w">
+      <div class="sec-head">
+        <div class="eyebrow"><i class="seg-dot" aria-hidden="true"></i><span data-k="whoTag"></span></div>
+        <h2 data-k="srvT"></h2>
+      </div>
+      <ul id="who"></ul>
+    </div>
+  </section>
+
+  <div class="ao-seam" aria-hidden="true">
+    <svg viewBox="0 0 1200 32" preserveAspectRatio="none">
+      <line x1="0" y1="16" x2="556" y2="16" stroke="currentColor" stroke-width="1"/>
+      <circle cx="600" cy="16" r="9" fill="none" stroke="var(--crim)" stroke-width="2.5" stroke-dasharray="16 5"/>
+      <line x1="646" y1="16" x2="1200" y2="16" stroke="currentColor" stroke-width="1"/>
+    </svg>
+  </div>
+
+  <section id="work">
+    <div class="w">
+      <div class="sec-head">
+        <div class="eyebrow"><i class="seg-dot" aria-hidden="true"></i><span data-k="wkTag"></span></div>
+        <h2 data-k="work"></h2>
+      </div>
+      <div id="grid"></div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact-sec">
+    <div class="w two contact-grid">
+      <div class="ctc">
+        <div class="eyebrow"><i class="seg-dot" aria-hidden="true"></i><span data-k="ctTag"></span></div>
+        <h2 data-k="ctaT"></h2>
+        <p data-k="ctaS"></p>
+        <ul class="cl">
+          <li><span data-k="fe"></span><a href="mailto:aotechsol@gmail.com" dir="ltr">aotechsol@gmail.com</a></li>
+          <li><span data-k="fp"></span><a href="tel:+201272691103" dir="ltr">+20 127 269 1103</a></li>
+        </ul>
+        <a class="btn bevel" id="wa" href="#contact">
+          <span data-k="wa"></span>
+          <svg class="btn-arrow" viewBox="0 0 18 18" width="16" height="16" aria-hidden="true">
+            <path d="M3 15l4.2-4.2 1.8 1.8 5.2-5.2M10.2 6.8H14.8v4.6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/>
+          </svg>
+        </a>
+      </div>
+      <div class="fm-wrap">
+        <form id="fm" class="fm">
+          <input class="hp" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <label><span data-k="fn"></span><input name="name" required autocomplete="name"></label>
+          <label><span data-k="fe"></span><input name="email" type="email" required autocomplete="email" dir="ltr"></label>
+          <label><span data-k="fp"></span><input name="phone" type="tel" required autocomplete="tel" dir="ltr" placeholder="+20 1XX XXX XXXX"></label>
+          <label><span data-k="fi"></span><select name="interest" id="io"></select></label>
+          <label><span data-k="fmsg"></span><textarea name="message" rows="3"></textarea></label>
+          <button class="btn bevel" type="submit">
+            <span data-k="send"></span>
+            <svg class="btn-arrow" viewBox="0 0 18 18" width="16" height="16" aria-hidden="true">
+              <path d="M3 15l4.2-4.2 1.8 1.8 5.2-5.2M10.2 6.8H14.8v4.6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/>
+            </svg>
+          </button>
+          <p id="fs" role="status"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="w foot-w">
+    <img src="assets/logo.png" alt="" class="foot-logo" aria-hidden="true">
+    <span data-k="foot"></span>
+  </div>
+</footer>
+
+<div id="pg" hidden></div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
